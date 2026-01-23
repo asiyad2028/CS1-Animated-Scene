@@ -22,7 +22,8 @@ body {
  height: 400px;
  margin: auto;
  border: 5px solid black;
- background-color: rgb(195, 207, 232);
+ background: url(https://i.pinimg.com/736x/35/f7/6b/35f76bcac97b418eeacb39a89fabd4ed.jpg);
+ background-size: cover;
  overflow: hidden; /* contain objects "on-screen" */
 }
 #floor{
