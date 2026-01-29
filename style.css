@@ -31,3 +31,17 @@ body {
     height: 60px;
     position:absolute;
 }
+
+#emma{
+    width:470px; 
+    position:absolute;
+    top:0px;
+    left:0px;
+    animation:emma-move 5s infinite linear;  
+}
+
+@keyframes emma-move{
+    0%{ transform: scale(1) translate(0px, 0px);}
+    50%{ transform: scale(.5) translate(10px, 10px);}
+    100%{transform: scale(0) translate(50px, 50px);}
+}
